@@ -1,0 +1,2390 @@
+[
+    {
+        "Drug ID":"DB00001",
+        "Synonym":"[Leu1, Thr2]-63-desulfohirudin"
+    },
+    {
+        "Drug ID":"DB00001",
+        "Synonym":"Desulfatohirudin"
+    },
+    {
+        "Drug ID":"DB00001",
+        "Synonym":"Hirudin variant-1"
+    },
+    {
+        "Drug ID":"DB00001",
+        "Synonym":"Lepirudin"
+    },
+    {
+        "Drug ID":"DB00001",
+        "Synonym":"Lepirudin recombinant"
+    },
+    {
+        "Drug ID":"DB00001",
+        "Synonym":"R-hirudin"
+    },
+    {
+        "Drug ID":"DB00002",
+        "Synonym":"Cetuximab"
+    },
+    {
+        "Drug ID":"DB00002",
+        "Synonym":"Cétuximab"
+    },
+    {
+        "Drug ID":"DB00002",
+        "Synonym":"Cetuximabum"
+    },
+    {
+        "Drug ID":"DB00003",
+        "Synonym":"Deoxyribonuclease (human clone 18-1 protein moiety)"
+    },
+    {
+        "Drug ID":"DB00003",
+        "Synonym":"Dornasa alfa"
+    },
+    {
+        "Drug ID":"DB00003",
+        "Synonym":"Dornase alfa"
+    },
+    {
+        "Drug ID":"DB00003",
+        "Synonym":"Dornase alfa, recombinant"
+    },
+    {
+        "Drug ID":"DB00003",
+        "Synonym":"Dornase alpha"
+    },
+    {
+        "Drug ID":"DB00003",
+        "Synonym":"Recombinant deoxyribonuclease (DNAse)"
+    },
+    {
+        "Drug ID":"DB00004",
+        "Synonym":"Denileukin"
+    },
+    {
+        "Drug ID":"DB00004",
+        "Synonym":"Denileukin diftitox"
+    },
+    {
+        "Drug ID":"DB00004",
+        "Synonym":"Interleukin-2\/diptheria toxin fusion protein"
+    },
+    {
+        "Drug ID":"DB00005",
+        "Synonym":"Etanercept"
+    },
+    {
+        "Drug ID":"DB00005",
+        "Synonym":"etanercept-szzs"
+    },
+    {
+        "Drug ID":"DB00005",
+        "Synonym":"etanercept-ykro"
+    },
+    {
+        "Drug ID":"DB00005",
+        "Synonym":"Recombinant human TNF"
+    },
+    {
+        "Drug ID":"DB00005",
+        "Synonym":"rhu TNFR:Fc"
+    },
+    {
+        "Drug ID":"DB00005",
+        "Synonym":"rhu-TNFR:Fc"
+    },
+    {
+        "Drug ID":"DB00005",
+        "Synonym":"TNFR-Immunoadhesin"
+    },
+    {
+        "Drug ID":"DB00006",
+        "Synonym":"Bivalirudin"
+    },
+    {
+        "Drug ID":"DB00006",
+        "Synonym":"Bivalirudina"
+    },
+    {
+        "Drug ID":"DB00006",
+        "Synonym":"Bivalirudinum"
+    },
+    {
+        "Drug ID":"DB00007",
+        "Synonym":"Leuprorelin"
+    },
+    {
+        "Drug ID":"DB00007",
+        "Synonym":"Leuprorelina"
+    },
+    {
+        "Drug ID":"DB00007",
+        "Synonym":"Leuproreline"
+    },
+    {
+        "Drug ID":"DB00007",
+        "Synonym":"Leuprorelinum"
+    },
+    {
+        "Drug ID":"DB00008",
+        "Synonym":"PEG-IFN alfa-2A"
+    },
+    {
+        "Drug ID":"DB00008",
+        "Synonym":"PEG-Interferon alfa-2A"
+    },
+    {
+        "Drug ID":"DB00008",
+        "Synonym":"Peginterferon alfa-2a"
+    },
+    {
+        "Drug ID":"DB00008",
+        "Synonym":"Pegylated Interfeaon alfa-2A"
+    },
+    {
+        "Drug ID":"DB00008",
+        "Synonym":"Pegylated interferon alfa-2a"
+    },
+    {
+        "Drug ID":"DB00008",
+        "Synonym":"Pegylated interferon alpha-2a"
+    },
+    {
+        "Drug ID":"DB00008",
+        "Synonym":"Pegylated-interferon alfa 2a"
+    },
+    {
+        "Drug ID":"DB00009",
+        "Synonym":"Alteplasa"
+    },
+    {
+        "Drug ID":"DB00009",
+        "Synonym":"Alteplase"
+    },
+    {
+        "Drug ID":"DB00009",
+        "Synonym":"Alteplase (genetical recombination)"
+    },
+    {
+        "Drug ID":"DB00009",
+        "Synonym":"Alteplase, recombinant"
+    },
+    {
+        "Drug ID":"DB00009",
+        "Synonym":"Alteplase,recombinant"
+    },
+    {
+        "Drug ID":"DB00009",
+        "Synonym":"Plasminogen activator (human tissue-type protein moiety)"
+    },
+    {
+        "Drug ID":"DB00009",
+        "Synonym":"rt-PA"
+    },
+    {
+        "Drug ID":"DB00009",
+        "Synonym":"t-PA"
+    },
+    {
+        "Drug ID":"DB00009",
+        "Synonym":"t-plasminogen activator"
+    },
+    {
+        "Drug ID":"DB00009",
+        "Synonym":"Tissue plasminogen activator"
+    },
+    {
+        "Drug ID":"DB00009",
+        "Synonym":"Tissue plasminogen activator alteplase"
+    },
+    {
+        "Drug ID":"DB00009",
+        "Synonym":"Tissue plasminogen activator, recombinant"
+    },
+    {
+        "Drug ID":"DB00009",
+        "Synonym":"tPA"
+    },
+    {
+        "Drug ID":"DB00010",
+        "Synonym":"Sermorelin"
+    },
+    {
+        "Drug ID":"DB00011",
+        "Synonym":"Interferon alfa-n1"
+    },
+    {
+        "Drug ID":"DB00011",
+        "Synonym":"Interferon alpha-n1 (INS)"
+    },
+    {
+        "Drug ID":"DB00011",
+        "Synonym":"WELL-FERON"
+    },
+    {
+        "Drug ID":"DB00011",
+        "Synonym":"WELLFERON"
+    },
+    {
+        "Drug ID":"DB00012",
+        "Synonym":"Darbepoetin"
+    },
+    {
+        "Drug ID":"DB00012",
+        "Synonym":"Darbepoetin alfa"
+    },
+    {
+        "Drug ID":"DB00012",
+        "Synonym":"Darbepoetin alfa,recombinant"
+    },
+    {
+        "Drug ID":"DB00012",
+        "Synonym":"Darbepoetina alfa"
+    },
+    {
+        "Drug ID":"DB00013",
+        "Synonym":"Kinase (enzyme-activating), uro-urokinase"
+    },
+    {
+        "Drug ID":"DB00013",
+        "Synonym":"TCUK"
+    },
+    {
+        "Drug ID":"DB00013",
+        "Synonym":"Tissue culture urokinase"
+    },
+    {
+        "Drug ID":"DB00013",
+        "Synonym":"Two-chain urokinase"
+    },
+    {
+        "Drug ID":"DB00013",
+        "Synonym":"Urochinasi"
+    },
+    {
+        "Drug ID":"DB00013",
+        "Synonym":"Urokinase"
+    },
+    {
+        "Drug ID":"DB00013",
+        "Synonym":"Urokinasum"
+    },
+    {
+        "Drug ID":"DB00013",
+        "Synonym":"Uroquinasa"
+    },
+    {
+        "Drug ID":"DB00014",
+        "Synonym":"Goserelin"
+    },
+    {
+        "Drug ID":"DB00014",
+        "Synonym":"Goserelina"
+    },
+    {
+        "Drug ID":"DB00015",
+        "Synonym":"Human t-PA (residues 1-3 and 176-527)"
+    },
+    {
+        "Drug ID":"DB00015",
+        "Synonym":"Reteplasa"
+    },
+    {
+        "Drug ID":"DB00015",
+        "Synonym":"Reteplase"
+    },
+    {
+        "Drug ID":"DB00015",
+        "Synonym":"Reteplase, recombinant"
+    },
+    {
+        "Drug ID":"DB00015",
+        "Synonym":"Reteplase,recombinant"
+    },
+    {
+        "Drug ID":"DB00016",
+        "Synonym":"E.P.O."
+    },
+    {
+        "Drug ID":"DB00016",
+        "Synonym":"Epoetin alfa"
+    },
+    {
+        "Drug ID":"DB00016",
+        "Synonym":"Epoetin alfa rDNA"
+    },
+    {
+        "Drug ID":"DB00016",
+        "Synonym":"Epoetin alfa-epbx"
+    },
+    {
+        "Drug ID":"DB00016",
+        "Synonym":"Epoetin alfa, recombinant"
+    },
+    {
+        "Drug ID":"DB00016",
+        "Synonym":"Epoetin beta"
+    },
+    {
+        "Drug ID":"DB00016",
+        "Synonym":"Epoetin beta rDNA"
+    },
+    {
+        "Drug ID":"DB00016",
+        "Synonym":"Epoetin epsilon"
+    },
+    {
+        "Drug ID":"DB00016",
+        "Synonym":"Epoetin gamma"
+    },
+    {
+        "Drug ID":"DB00016",
+        "Synonym":"Epoetin gamma rDNA"
+    },
+    {
+        "Drug ID":"DB00016",
+        "Synonym":"Epoetin kappa"
+    },
+    {
+        "Drug ID":"DB00016",
+        "Synonym":"Epoetin omega"
+    },
+    {
+        "Drug ID":"DB00016",
+        "Synonym":"Epoetin theta"
+    },
+    {
+        "Drug ID":"DB00016",
+        "Synonym":"Epoetin zeta"
+    },
+    {
+        "Drug ID":"DB00016",
+        "Synonym":"Epoetina alfa"
+    },
+    {
+        "Drug ID":"DB00016",
+        "Synonym":"Epoetina beta"
+    },
+    {
+        "Drug ID":"DB00016",
+        "Synonym":"Epoetina dseta"
+    },
+    {
+        "Drug ID":"DB00016",
+        "Synonym":"Epoetina zeta"
+    },
+    {
+        "Drug ID":"DB00016",
+        "Synonym":"Epoétine zêta"
+    },
+    {
+        "Drug ID":"DB00016",
+        "Synonym":"Epoetinum zeta"
+    },
+    {
+        "Drug ID":"DB00016",
+        "Synonym":"Erythropoiesis stimulating factor"
+    },
+    {
+        "Drug ID":"DB00016",
+        "Synonym":"Erythropoietin (human, recombinant)"
+    },
+    {
+        "Drug ID":"DB00016",
+        "Synonym":"Erythropoietin (recombinant human)"
+    },
+    {
+        "Drug ID":"DB00016",
+        "Synonym":"ESF"
+    },
+    {
+        "Drug ID":"DB00016",
+        "Synonym":"SH-polypeptide-72"
+    },
+    {
+        "Drug ID":"DB00017",
+        "Synonym":"Calcitonin (Salmon Synthetic)"
+    },
+    {
+        "Drug ID":"DB00017",
+        "Synonym":"Calcitonin salmon"
+    },
+    {
+        "Drug ID":"DB00017",
+        "Synonym":"Calcitonin salmon recombinant"
+    },
+    {
+        "Drug ID":"DB00017",
+        "Synonym":"Calcitonin-salmon"
+    },
+    {
+        "Drug ID":"DB00017",
+        "Synonym":"Calcitonin, salmon"
+    },
+    {
+        "Drug ID":"DB00017",
+        "Synonym":"Calcitonina salmón sintética"
+    },
+    {
+        "Drug ID":"DB00017",
+        "Synonym":"Recombinant salmon calcitonin"
+    },
+    {
+        "Drug ID":"DB00017",
+        "Synonym":"Salmon calcitonin"
+    },
+    {
+        "Drug ID":"DB00018",
+        "Synonym":"Interferon alfa-n3"
+    },
+    {
+        "Drug ID":"DB00019",
+        "Synonym":"Granulocyte colony-stimulating factor pegfilgrastim"
+    },
+    {
+        "Drug ID":"DB00019",
+        "Synonym":"peg-filgrastim"
+    },
+    {
+        "Drug ID":"DB00019",
+        "Synonym":"Pegfilgrastim"
+    },
+    {
+        "Drug ID":"DB00019",
+        "Synonym":"pegfilgrastim-apgf"
+    },
+    {
+        "Drug ID":"DB00019",
+        "Synonym":"pegfilgrastim-bmez"
+    },
+    {
+        "Drug ID":"DB00019",
+        "Synonym":"pegfilgrastim-cbqv"
+    },
+    {
+        "Drug ID":"DB00019",
+        "Synonym":"pegfilgrastim-jmdb"
+    },
+    {
+        "Drug ID":"DB00020",
+        "Synonym":"Recombinant human granulocyte-macrophage colony stimulating factor"
+    },
+    {
+        "Drug ID":"DB00020",
+        "Synonym":"rGM-CSF"
+    },
+    {
+        "Drug ID":"DB00020",
+        "Synonym":"rHu GM-CSF"
+    },
+    {
+        "Drug ID":"DB00020",
+        "Synonym":"Sargramostim"
+    },
+    {
+        "Drug ID":"DB00022",
+        "Synonym":"Peginterferon alfa-2b"
+    },
+    {
+        "Drug ID":"DB00023",
+        "Synonym":"Asparaginase"
+    },
+    {
+        "Drug ID":"DB00023",
+        "Synonym":"Asparaginase (E. coli)"
+    },
+    {
+        "Drug ID":"DB00023",
+        "Synonym":"Colaspase"
+    },
+    {
+        "Drug ID":"DB00023",
+        "Synonym":"Escherichia coli L-asparaginase"
+    },
+    {
+        "Drug ID":"DB00023",
+        "Synonym":"L-asparaginase"
+    },
+    {
+        "Drug ID":"DB00023",
+        "Synonym":"L-asparagine amidohydrolase"
+    },
+    {
+        "Drug ID":"DB00024",
+        "Synonym":"Recombinant Human Thyroid Stimulating Hormone"
+    },
+    {
+        "Drug ID":"DB00024",
+        "Synonym":"Recombinant thyrotropin alfa"
+    },
+    {
+        "Drug ID":"DB00024",
+        "Synonym":"rhTSH"
+    },
+    {
+        "Drug ID":"DB00024",
+        "Synonym":"rTSH"
+    },
+    {
+        "Drug ID":"DB00024",
+        "Synonym":"Thyrotropin alfa"
+    },
+    {
+        "Drug ID":"DB00024",
+        "Synonym":"Thyrotropin alpha"
+    },
+    {
+        "Drug ID":"DB00025",
+        "Synonym":"Antihemophilic factor (recombinant)"
+    },
+    {
+        "Drug ID":"DB00025",
+        "Synonym":"Antihemophilic factor recombinant"
+    },
+    {
+        "Drug ID":"DB00025",
+        "Synonym":"Antihemophilic factor, human recombinant"
+    },
+    {
+        "Drug ID":"DB00025",
+        "Synonym":"Antihemophilic factor, recombinant"
+    },
+    {
+        "Drug ID":"DB00025",
+        "Synonym":"Coagulation factor VIII, recombinant"
+    },
+    {
+        "Drug ID":"DB00025",
+        "Synonym":"Factor VIII (rDNA)"
+    },
+    {
+        "Drug ID":"DB00025",
+        "Synonym":"Factor VIII (Recombinant)"
+    },
+    {
+        "Drug ID":"DB00025",
+        "Synonym":"Factor VIII recombin"
+    },
+    {
+        "Drug ID":"DB00025",
+        "Synonym":"Factor VIII, recombinant"
+    },
+    {
+        "Drug ID":"DB00025",
+        "Synonym":"Human Factor VIII (Recombinant)"
+    },
+    {
+        "Drug ID":"DB00025",
+        "Synonym":"Human factor VIII recombinant"
+    },
+    {
+        "Drug ID":"DB00025",
+        "Synonym":"Octocog alfa"
+    },
+    {
+        "Drug ID":"DB00025",
+        "Synonym":"rAHF"
+    },
+    {
+        "Drug ID":"DB00025",
+        "Synonym":"Recombinant antihemophilic factor VIII"
+    },
+    {
+        "Drug ID":"DB00026",
+        "Synonym":"Anakinra"
+    },
+    {
+        "Drug ID":"DB00026",
+        "Synonym":"IL-1RA"
+    },
+    {
+        "Drug ID":"DB00026",
+        "Synonym":"Interleukin-1 receptor antagonist anakinra"
+    },
+    {
+        "Drug ID":"DB00027",
+        "Synonym":"Bacillus brevis gramicidin D"
+    },
+    {
+        "Drug ID":"DB00027",
+        "Synonym":"Gramicidin"
+    },
+    {
+        "Drug ID":"DB00027",
+        "Synonym":"Gramicidin A"
+    },
+    {
+        "Drug ID":"DB00027",
+        "Synonym":"Gramicidin B"
+    },
+    {
+        "Drug ID":"DB00027",
+        "Synonym":"Gramicidin C"
+    },
+    {
+        "Drug ID":"DB00027",
+        "Synonym":"Gramicidina"
+    },
+    {
+        "Drug ID":"DB00027",
+        "Synonym":"Gramicidine"
+    },
+    {
+        "Drug ID":"DB00028",
+        "Synonym":"Aerosolized pooled immune globulin"
+    },
+    {
+        "Drug ID":"DB00028",
+        "Synonym":"Human gammaglobulin"
+    },
+    {
+        "Drug ID":"DB00028",
+        "Synonym":"Human IGG"
+    },
+    {
+        "Drug ID":"DB00028",
+        "Synonym":"Human immunoglobulin G"
+    },
+    {
+        "Drug ID":"DB00028",
+        "Synonym":"Human normal immunoglobulin"
+    },
+    {
+        "Drug ID":"DB00028",
+        "Synonym":"Immune globulin (human)"
+    },
+    {
+        "Drug ID":"DB00028",
+        "Synonym":"Immune globulin human"
+    },
+    {
+        "Drug ID":"DB00028",
+        "Synonym":"Immunoglobulin (human)"
+    },
+    {
+        "Drug ID":"DB00028",
+        "Synonym":"Immunoglobulin G (human)"
+    },
+    {
+        "Drug ID":"DB00028",
+        "Synonym":"Immunoglobulin G, human"
+    },
+    {
+        "Drug ID":"DB00028",
+        "Synonym":"Intravenous immune globulin (human)"
+    },
+    {
+        "Drug ID":"DB00028",
+        "Synonym":"Intravenous immunoglobulin (IVIg)"
+    },
+    {
+        "Drug ID":"DB00029",
+        "Synonym":"Anisoylated plasminogen streptokinase activator complex"
+    },
+    {
+        "Drug ID":"DB00029",
+        "Synonym":"Anistreplase"
+    },
+    {
+        "Drug ID":"DB00029",
+        "Synonym":"APSAC"
+    },
+    {
+        "Drug ID":"DB00030",
+        "Synonym":"High molecular weight insulin human"
+    },
+    {
+        "Drug ID":"DB00030",
+        "Synonym":"Human insulin"
+    },
+    {
+        "Drug ID":"DB00030",
+        "Synonym":"human insulin (rDNA)"
+    },
+    {
+        "Drug ID":"DB00030",
+        "Synonym":"Insulin (human)"
+    },
+    {
+        "Drug ID":"DB00030",
+        "Synonym":"Insulin human"
+    },
+    {
+        "Drug ID":"DB00030",
+        "Synonym":"Insulin human [rDNA origin]"
+    },
+    {
+        "Drug ID":"DB00030",
+        "Synonym":"Insulin Human Regular"
+    },
+    {
+        "Drug ID":"DB00030",
+        "Synonym":"Insulin human regular (rDNA)"
+    },
+    {
+        "Drug ID":"DB00030",
+        "Synonym":"Insulin human, rDNA origin"
+    },
+    {
+        "Drug ID":"DB00030",
+        "Synonym":"Insulin recombinant human"
+    },
+    {
+        "Drug ID":"DB00030",
+        "Synonym":"Insulin recombinant purified human"
+    },
+    {
+        "Drug ID":"DB00030",
+        "Synonym":"Insulin regular"
+    },
+    {
+        "Drug ID":"DB00030",
+        "Synonym":"Insulin, human"
+    },
+    {
+        "Drug ID":"DB00030",
+        "Synonym":"Insulina regular"
+    },
+    {
+        "Drug ID":"DB00030",
+        "Synonym":"Neutral insulin"
+    },
+    {
+        "Drug ID":"DB00030",
+        "Synonym":"Regular Insulin, human"
+    },
+    {
+        "Drug ID":"DB00030",
+        "Synonym":"Soluble insulin"
+    },
+    {
+        "Drug ID":"DB00031",
+        "Synonym":"Tenecteplasa"
+    },
+    {
+        "Drug ID":"DB00031",
+        "Synonym":"Tenecteplase"
+    },
+    {
+        "Drug ID":"DB00031",
+        "Synonym":"TNK-tPA"
+    },
+    {
+        "Drug ID":"DB00032",
+        "Synonym":"Human menopausal gonadotrophin"
+    },
+    {
+        "Drug ID":"DB00032",
+        "Synonym":"Menotrophin"
+    },
+    {
+        "Drug ID":"DB00032",
+        "Synonym":"Menotropin"
+    },
+    {
+        "Drug ID":"DB00032",
+        "Synonym":"Menotropina"
+    },
+    {
+        "Drug ID":"DB00032",
+        "Synonym":"Menotropins (FSH;LH)"
+    },
+    {
+        "Drug ID":"DB00033",
+        "Synonym":"IFN-gamma 1b"
+    },
+    {
+        "Drug ID":"DB00033",
+        "Synonym":"IFN-gamma-1b"
+    },
+    {
+        "Drug ID":"DB00033",
+        "Synonym":"Interferon gamma 1-b"
+    },
+    {
+        "Drug ID":"DB00033",
+        "Synonym":"Interferon gamma-1b"
+    },
+    {
+        "Drug ID":"DB00033",
+        "Synonym":"Interferon gamma-1b, recombinant"
+    },
+    {
+        "Drug ID":"DB00033",
+        "Synonym":"Interferon gamma-2a"
+    },
+    {
+        "Drug ID":"DB00034",
+        "Synonym":"Interferon alfa-2a"
+    },
+    {
+        "Drug ID":"DB00034",
+        "Synonym":"Interferon alfa-2a (genetical recombination)"
+    },
+    {
+        "Drug ID":"DB00034",
+        "Synonym":"Interferon alfa-2a (recombinant)"
+    },
+    {
+        "Drug ID":"DB00034",
+        "Synonym":"Interferon alfa-2a, recombinant"
+    },
+    {
+        "Drug ID":"DB00034",
+        "Synonym":"Interferon alfa-2a,recombinant"
+    },
+    {
+        "Drug ID":"DB00034",
+        "Synonym":"Interferon alpha-2a"
+    },
+    {
+        "Drug ID":"DB00034",
+        "Synonym":"Interferon-alfa-2a"
+    },
+    {
+        "Drug ID":"DB00034",
+        "Synonym":"Recombinant human interferon alfa-2a"
+    },
+    {
+        "Drug ID":"DB00034",
+        "Synonym":"Recombinant human interferon-alfa-2a"
+    },
+    {
+        "Drug ID":"DB00034",
+        "Synonym":"rIFN-alpha-2a"
+    },
+    {
+        "Drug ID":"DB00034",
+        "Synonym":"SH-polypeptide-46"
+    },
+    {
+        "Drug ID":"DB00035",
+        "Synonym":"1-(3-mercaptopropionic acid)-8-D-arginine-vasopressin"
+    },
+    {
+        "Drug ID":"DB00035",
+        "Synonym":"1-deamino-8-D-arginine vasopressin"
+    },
+    {
+        "Drug ID":"DB00035",
+        "Synonym":"1-desamino-8-D-arginine vasopressin"
+    },
+    {
+        "Drug ID":"DB00035",
+        "Synonym":"dDAVP"
+    },
+    {
+        "Drug ID":"DB00035",
+        "Synonym":"Desmopresina"
+    },
+    {
+        "Drug ID":"DB00035",
+        "Synonym":"Desmopressin"
+    },
+    {
+        "Drug ID":"DB00035",
+        "Synonym":"Desmopressine"
+    },
+    {
+        "Drug ID":"DB00035",
+        "Synonym":"Desmopressinum"
+    },
+    {
+        "Drug ID":"DB00036",
+        "Synonym":"Coagulation factor VIIa"
+    },
+    {
+        "Drug ID":"DB00036",
+        "Synonym":"Coagulation factor VIIa (recombinant)"
+    },
+    {
+        "Drug ID":"DB00036",
+        "Synonym":"Coagulation factor VIIa (recombinant)-jncw"
+    },
+    {
+        "Drug ID":"DB00036",
+        "Synonym":"Eptacog alfa"
+    },
+    {
+        "Drug ID":"DB00036",
+        "Synonym":"Eptacog alfa (activated)"
+    },
+    {
+        "Drug ID":"DB00036",
+        "Synonym":"rFVIIa"
+    },
+    {
+        "Drug ID":"DB00038",
+        "Synonym":"IL-11"
+    },
+    {
+        "Drug ID":"DB00038",
+        "Synonym":"Interleukin 11"
+    },
+    {
+        "Drug ID":"DB00038",
+        "Synonym":"Interleukin-11"
+    },
+    {
+        "Drug ID":"DB00038",
+        "Synonym":"Oprelvekin"
+    },
+    {
+        "Drug ID":"DB00038",
+        "Synonym":"Recombinant interleukin-11"
+    },
+    {
+        "Drug ID":"DB00039",
+        "Synonym":"24-163 fibroblast growth factor 7 (human)"
+    },
+    {
+        "Drug ID":"DB00039",
+        "Synonym":"Palifermin"
+    },
+    {
+        "Drug ID":"DB00039",
+        "Synonym":"Palifermina"
+    },
+    {
+        "Drug ID":"DB00040",
+        "Synonym":"Glucagon"
+    },
+    {
+        "Drug ID":"DB00040",
+        "Synonym":"Glucagon (recombinant dna origin)"
+    },
+    {
+        "Drug ID":"DB00040",
+        "Synonym":"Glucagon recombinant"
+    },
+    {
+        "Drug ID":"DB00040",
+        "Synonym":"Glucagon, human"
+    },
+    {
+        "Drug ID":"DB00040",
+        "Synonym":"Glucagon, porcine"
+    },
+    {
+        "Drug ID":"DB00040",
+        "Synonym":"Glucagone"
+    },
+    {
+        "Drug ID":"DB00040",
+        "Synonym":"Glucagonum"
+    },
+    {
+        "Drug ID":"DB00041",
+        "Synonym":"125-L-serine-2-133-interleukin 2 (human reduced)"
+    },
+    {
+        "Drug ID":"DB00041",
+        "Synonym":"Aldesleukin"
+    },
+    {
+        "Drug ID":"DB00041",
+        "Synonym":"Aldesleukina"
+    },
+    {
+        "Drug ID":"DB00041",
+        "Synonym":"ILT-101"
+    },
+    {
+        "Drug ID":"DB00041",
+        "Synonym":"ILT101"
+    },
+    {
+        "Drug ID":"DB00041",
+        "Synonym":"Interleukin-2 aldesleukin"
+    },
+    {
+        "Drug ID":"DB00041",
+        "Synonym":"Interleukin-2(2-133),125-ser"
+    },
+    {
+        "Drug ID":"DB00041",
+        "Synonym":"Recombinant human interleukin-2"
+    },
+    {
+        "Drug ID":"DB00041",
+        "Synonym":"Recombinant interleukin-2 human"
+    },
+    {
+        "Drug ID":"DB00042",
+        "Synonym":"Botulin B"
+    },
+    {
+        "Drug ID":"DB00042",
+        "Synonym":"Botulinum antitoxin type B"
+    },
+    {
+        "Drug ID":"DB00042",
+        "Synonym":"Botulinum B toxin"
+    },
+    {
+        "Drug ID":"DB00042",
+        "Synonym":"Botulinum neurotoxin type B precursor"
+    },
+    {
+        "Drug ID":"DB00042",
+        "Synonym":"Botulinum toxin type B"
+    },
+    {
+        "Drug ID":"DB00042",
+        "Synonym":"BTX-B"
+    },
+    {
+        "Drug ID":"DB00042",
+        "Synonym":"RimabotulinumtoxinB"
+    },
+    {
+        "Drug ID":"DB00042",
+        "Synonym":"Toxina botulínica B"
+    },
+    {
+        "Drug ID":"DB00043",
+        "Synonym":"Omalizumab"
+    },
+    {
+        "Drug ID":"DB00044",
+        "Synonym":"Lutropin alfa"
+    },
+    {
+        "Drug ID":"DB00044",
+        "Synonym":"Lutropin alpha"
+    },
+    {
+        "Drug ID":"DB00044",
+        "Synonym":"Lutropina alfa"
+    },
+    {
+        "Drug ID":"DB00045",
+        "Synonym":"Lipoprotein OspA antigen recombinant"
+    },
+    {
+        "Drug ID":"DB00045",
+        "Synonym":"Lipoprotein outer surface a borrelia burgdorferi antigen"
+    },
+    {
+        "Drug ID":"DB00045",
+        "Synonym":"OspA lipoprotein"
+    },
+    {
+        "Drug ID":"DB00046",
+        "Synonym":"Insulin lispro"
+    },
+    {
+        "Drug ID":"DB00046",
+        "Synonym":"Insulin lispro (genetical recombination)"
+    },
+    {
+        "Drug ID":"DB00046",
+        "Synonym":"Insulin lispro (rDNA origin)"
+    },
+    {
+        "Drug ID":"DB00046",
+        "Synonym":"Insulin lispro protamine"
+    },
+    {
+        "Drug ID":"DB00046",
+        "Synonym":"Insulin lispro protamine recombinant"
+    },
+    {
+        "Drug ID":"DB00046",
+        "Synonym":"Insulin lispro recombinant"
+    },
+    {
+        "Drug ID":"DB00046",
+        "Synonym":"insulin lispro-aabc"
+    },
+    {
+        "Drug ID":"DB00046",
+        "Synonym":"Insulin,lispro,human\/rDNA"
+    },
+    {
+        "Drug ID":"DB00046",
+        "Synonym":"Insulin,lispro,protamine\/rDNA"
+    },
+    {
+        "Drug ID":"DB00046",
+        "Synonym":"Insulina lispro"
+    },
+    {
+        "Drug ID":"DB00047",
+        "Synonym":"Insulin glargine"
+    },
+    {
+        "Drug ID":"DB00047",
+        "Synonym":"Insulin glargine (rDNA origin)"
+    },
+    {
+        "Drug ID":"DB00047",
+        "Synonym":"Insulin glargine recombinant"
+    },
+    {
+        "Drug ID":"DB00047",
+        "Synonym":"insulin glargine-yfgn"
+    },
+    {
+        "Drug ID":"DB00047",
+        "Synonym":"Insulina glargina"
+    },
+    {
+        "Drug ID":"DB00048",
+        "Synonym":"Clostridiopeptidase A"
+    },
+    {
+        "Drug ID":"DB00048",
+        "Synonym":"Clostridium histolyticum enzymes"
+    },
+    {
+        "Drug ID":"DB00048",
+        "Synonym":"Collagenase"
+    },
+    {
+        "Drug ID":"DB00048",
+        "Synonym":"Collagenase clostridium histolyticum"
+    },
+    {
+        "Drug ID":"DB00048",
+        "Synonym":"collagenase clostridium histolyticum-aaes"
+    },
+    {
+        "Drug ID":"DB00049",
+        "Synonym":"Rasburicasa"
+    },
+    {
+        "Drug ID":"DB00049",
+        "Synonym":"Rasburicase"
+    },
+    {
+        "Drug ID":"DB00049",
+        "Synonym":"Recombinant urate oxidase"
+    },
+    {
+        "Drug ID":"DB00049",
+        "Synonym":"Urate oxidase"
+    },
+    {
+        "Drug ID":"DB00050",
+        "Synonym":"Cetrorelix"
+    },
+    {
+        "Drug ID":"DB00050",
+        "Synonym":"Cetrorelixum"
+    },
+    {
+        "Drug ID":"DB00051",
+        "Synonym":"Adalimumab"
+    },
+    {
+        "Drug ID":"DB00051",
+        "Synonym":"Adalimumab (genetical recombination)"
+    },
+    {
+        "Drug ID":"DB00051",
+        "Synonym":"adalimumab-adaz"
+    },
+    {
+        "Drug ID":"DB00051",
+        "Synonym":"adalimumab-adbm"
+    },
+    {
+        "Drug ID":"DB00051",
+        "Synonym":"adalimumab-afzb"
+    },
+    {
+        "Drug ID":"DB00051",
+        "Synonym":"adalimumab-atto"
+    },
+    {
+        "Drug ID":"DB00051",
+        "Synonym":"adalimumab-bwwd"
+    },
+    {
+        "Drug ID":"DB00051",
+        "Synonym":"adalimumab-fkjp"
+    },
+    {
+        "Drug ID":"DB00052",
+        "Synonym":"Growth hormone"
+    },
+    {
+        "Drug ID":"DB00052",
+        "Synonym":"Growth hormone (human)"
+    },
+    {
+        "Drug ID":"DB00052",
+        "Synonym":"hGH"
+    },
+    {
+        "Drug ID":"DB00052",
+        "Synonym":"Human growth hormone"
+    },
+    {
+        "Drug ID":"DB00052",
+        "Synonym":"Recombinant human growth hormone"
+    },
+    {
+        "Drug ID":"DB00052",
+        "Synonym":"rhGH"
+    },
+    {
+        "Drug ID":"DB00052",
+        "Synonym":"Somatotropin (human)"
+    },
+    {
+        "Drug ID":"DB00052",
+        "Synonym":"Somatotropin human"
+    },
+    {
+        "Drug ID":"DB00052",
+        "Synonym":"Somatotropin human growth hormone"
+    },
+    {
+        "Drug ID":"DB00052",
+        "Synonym":"Somatropin"
+    },
+    {
+        "Drug ID":"DB00052",
+        "Synonym":"Somatropin (rDNA origin)"
+    },
+    {
+        "Drug ID":"DB00052",
+        "Synonym":"Somatropin (recombinant DNA origin)"
+    },
+    {
+        "Drug ID":"DB00052",
+        "Synonym":"Somatropin [rDNA origin]"
+    },
+    {
+        "Drug ID":"DB00052",
+        "Synonym":"Somatropin recombinant"
+    },
+    {
+        "Drug ID":"DB00052",
+        "Synonym":"Somatropin(recombinant DNA origin)"
+    },
+    {
+        "Drug ID":"DB00052",
+        "Synonym":"Somatropina"
+    },
+    {
+        "Drug ID":"DB00053",
+        "Synonym":"Imiglucerasa"
+    },
+    {
+        "Drug ID":"DB00053",
+        "Synonym":"Imiglucerase"
+    },
+    {
+        "Drug ID":"DB00054",
+        "Synonym":"Abciximab"
+    },
+    {
+        "Drug ID":"DB00054",
+        "Synonym":"Abciximab (genetical recombination)"
+    },
+    {
+        "Drug ID":"DB00054",
+        "Synonym":"c7E3"
+    },
+    {
+        "Drug ID":"DB00055",
+        "Synonym":"Activated protein C"
+    },
+    {
+        "Drug ID":"DB00055",
+        "Synonym":"Blood coagulation factor XIV (human)"
+    },
+    {
+        "Drug ID":"DB00055",
+        "Synonym":"Drotrecogin alfa (activated)"
+    },
+    {
+        "Drug ID":"DB00055",
+        "Synonym":"Drotrecogin alfa (activated), lyophilized"
+    },
+    {
+        "Drug ID":"DB00055",
+        "Synonym":"Drotrecogin alfa activated"
+    },
+    {
+        "Drug ID":"DB00055",
+        "Synonym":"Drotrecogin alfa, activated"
+    },
+    {
+        "Drug ID":"DB00055",
+        "Synonym":"Drotrecogin-alfa"
+    },
+    {
+        "Drug ID":"DB00055",
+        "Synonym":"Recombinant human activated protein C (rH-APC)"
+    },
+    {
+        "Drug ID":"DB00056",
+        "Synonym":"Gemtuzumab ozogamicin"
+    },
+    {
+        "Drug ID":"DB00057",
+        "Synonym":"Indium (111In) satumomab pendetide"
+    },
+    {
+        "Drug ID":"DB00057",
+        "Synonym":"Indium In 111 satumomab pendetide"
+    },
+    {
+        "Drug ID":"DB00057",
+        "Synonym":"Indium-111 satumomab pendetide"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":".Alpha.-1 protease inhibitor"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":".Alpha.1-proteinase inhibitor human"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"122320-05-2"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"Alfa 1-proteinase inhibitor (human)"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"Alfa-1-antitripsina"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"Alfa1 antitrypsin"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"Alpha 1-antitrypsin"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"Alpha 1-Proteinase Inhibitor"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"Alpha 1-proteinase inhibitor (human)"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"Alpha 1-proteinase inhibitor human"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"Alpha 1-proteinase inhibitor, human"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"Alpha-1 protease inhibitor"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"Alpha-1 proteinase inhibitor (human)"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"Alpha-1-antiproteinase"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"Alpha-1-antitrypsin"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"Alpha-1-proteinase Inhibitor (human)"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"Alpha-1-proteinase inhibitor human"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"Alpha-1-proteinase Inhibitor, Human"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"Alpha-1-proteinase inhibitor,human"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"Alpha1-proteinase Inhibitor"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"Alpha1-proteinase inhibitor (human)"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"Alpha1-proteinase inhibitor human"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"Antileukoproteinase"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"API"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"Mucus proteinase inhibitor"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"Protease inhibitor wap4"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"Recombinant secretory leucocyte protease inhibitor"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"Recombinant secretory leukocyte protease inhibitor"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"Secretory leukocyte protease inhibitor (human)"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"SLPI"
+    },
+    {
+        "Drug ID":"DB00058",
+        "Synonym":"Wap four-disulfide core domain protein 4"
+    },
+    {
+        "Drug ID":"DB00059",
+        "Synonym":"Peg-asparaginase"
+    },
+    {
+        "Drug ID":"DB00059",
+        "Synonym":"Peg\/L-asparaginase"
+    },
+    {
+        "Drug ID":"DB00059",
+        "Synonym":"Pegaspargasa"
+    },
+    {
+        "Drug ID":"DB00059",
+        "Synonym":"Pegaspargase"
+    },
+    {
+        "Drug ID":"DB00060",
+        "Synonym":"Interferon beta 1-a"
+    },
+    {
+        "Drug ID":"DB00060",
+        "Synonym":"Interferon beta 1a"
+    },
+    {
+        "Drug ID":"DB00060",
+        "Synonym":"Interferon beta-1a"
+    },
+    {
+        "Drug ID":"DB00060",
+        "Synonym":"Interferon beta-1a (recombinant human)"
+    },
+    {
+        "Drug ID":"DB00060",
+        "Synonym":"Interferon beta-1a (recombinant)"
+    },
+    {
+        "Drug ID":"DB00060",
+        "Synonym":"Interferon beta-1a,recombinant"
+    },
+    {
+        "Drug ID":"DB00060",
+        "Synonym":"Interferon beta, recombinant human"
+    },
+    {
+        "Drug ID":"DB00060",
+        "Synonym":"Interferon-beta-1a"
+    },
+    {
+        "Drug ID":"DB00060",
+        "Synonym":"SNG001"
+    },
+    {
+        "Drug ID":"DB00061",
+        "Synonym":"(monomethoxypolyethylene glycol succinimidyl) 11-17-adenosine deaminase"
+    },
+    {
+        "Drug ID":"DB00061",
+        "Synonym":"PEG-adenosine deaminase"
+    },
+    {
+        "Drug ID":"DB00061",
+        "Synonym":"pegADA"
+    },
+    {
+        "Drug ID":"DB00061",
+        "Synonym":"Pegademase"
+    },
+    {
+        "Drug ID":"DB00061",
+        "Synonym":"Pegademase bovine"
+    },
+    {
+        "Drug ID":"DB00062",
+        "Synonym":"Albumin (human)"
+    },
+    {
+        "Drug ID":"DB00062",
+        "Synonym":"Albumin human"
+    },
+    {
+        "Drug ID":"DB00062",
+        "Synonym":"Albumin, blood"
+    },
+    {
+        "Drug ID":"DB00062",
+        "Synonym":"Albumin, human"
+    },
+    {
+        "Drug ID":"DB00062",
+        "Synonym":"Albumin, human-kjda"
+    },
+    {
+        "Drug ID":"DB00062",
+        "Synonym":"Human albumin"
+    },
+    {
+        "Drug ID":"DB00062",
+        "Synonym":"Human serum albumin"
+    },
+    {
+        "Drug ID":"DB00062",
+        "Synonym":"Serum albumin"
+    },
+    {
+        "Drug ID":"DB00063",
+        "Synonym":"Eptifibatida"
+    },
+    {
+        "Drug ID":"DB00063",
+        "Synonym":"Eptifibatide"
+    },
+    {
+        "Drug ID":"DB00063",
+        "Synonym":"Integrelin"
+    },
+    {
+        "Drug ID":"DB00063",
+        "Synonym":"Intrifiban"
+    },
+    {
+        "Drug ID":"DB00065",
+        "Synonym":"Infliximab"
+    },
+    {
+        "Drug ID":"DB00065",
+        "Synonym":"Infliximab (genetical recombination)"
+    },
+    {
+        "Drug ID":"DB00065",
+        "Synonym":"Infliximab-abda"
+    },
+    {
+        "Drug ID":"DB00065",
+        "Synonym":"Infliximab-axxq"
+    },
+    {
+        "Drug ID":"DB00065",
+        "Synonym":"Infliximab-dyyb"
+    },
+    {
+        "Drug ID":"DB00065",
+        "Synonym":"Infliximab-qbtx"
+    },
+    {
+        "Drug ID":"DB00066",
+        "Synonym":"Folitropina alfa"
+    },
+    {
+        "Drug ID":"DB00066",
+        "Synonym":"Folitropina beta"
+    },
+    {
+        "Drug ID":"DB00066",
+        "Synonym":"Folitropina delta"
+    },
+    {
+        "Drug ID":"DB00066",
+        "Synonym":"Follicle stimulating hormone"
+    },
+    {
+        "Drug ID":"DB00066",
+        "Synonym":"Follitrophin alfa"
+    },
+    {
+        "Drug ID":"DB00066",
+        "Synonym":"Follitrophin alpha"
+    },
+    {
+        "Drug ID":"DB00066",
+        "Synonym":"Follitrophin beta"
+    },
+    {
+        "Drug ID":"DB00066",
+        "Synonym":"Follitropin alfa"
+    },
+    {
+        "Drug ID":"DB00066",
+        "Synonym":"Follitropin alfa\/beta"
+    },
+    {
+        "Drug ID":"DB00066",
+        "Synonym":"Follitropin alpha"
+    },
+    {
+        "Drug ID":"DB00066",
+        "Synonym":"Follitropin beta"
+    },
+    {
+        "Drug ID":"DB00066",
+        "Synonym":"Follitropin delta"
+    },
+    {
+        "Drug ID":"DB00066",
+        "Synonym":"Follitropin gamma"
+    },
+    {
+        "Drug ID":"DB00066",
+        "Synonym":"Follotropin recombinant"
+    },
+    {
+        "Drug ID":"DB00066",
+        "Synonym":"FSH"
+    },
+    {
+        "Drug ID":"DB00066",
+        "Synonym":"FSH alpha"
+    },
+    {
+        "Drug ID":"DB00066",
+        "Synonym":"FSH-a"
+    },
+    {
+        "Drug ID":"DB00066",
+        "Synonym":"FSH-b"
+    },
+    {
+        "Drug ID":"DB00066",
+        "Synonym":"FSH-beta"
+    },
+    {
+        "Drug ID":"DB00066",
+        "Synonym":"Recombinant human follicle stimulating hormone beta"
+    },
+    {
+        "Drug ID":"DB00066",
+        "Synonym":"Recombinant human follicle-stimulating hormone (r-HFSH)"
+    },
+    {
+        "Drug ID":"DB00066",
+        "Synonym":"rFSH-alpha"
+    },
+    {
+        "Drug ID":"DB00067",
+        "Synonym":"Vasopressin, unspecified"
+    },
+    {
+        "Drug ID":"DB00067",
+        "Synonym":"Vasopressina"
+    },
+    {
+        "Drug ID":"DB00068",
+        "Synonym":"Interferon beta 1b (recombinant)"
+    },
+    {
+        "Drug ID":"DB00068",
+        "Synonym":"Interferon beta-1b"
+    },
+    {
+        "Drug ID":"DB00068",
+        "Synonym":"Interferon beta-1b,recombinant"
+    },
+    {
+        "Drug ID":"DB00068",
+        "Synonym":"Interferon-beta-1b"
+    },
+    {
+        "Drug ID":"DB00068",
+        "Synonym":"Recombinant interferon beta-1b"
+    },
+    {
+        "Drug ID":"DB00069",
+        "Synonym":"IFN Alfacon-1"
+    },
+    {
+        "Drug ID":"DB00069",
+        "Synonym":"IFN-Con1"
+    },
+    {
+        "Drug ID":"DB00069",
+        "Synonym":"Interferon alfacon-1"
+    },
+    {
+        "Drug ID":"DB00070",
+        "Synonym":"Hyaluronidase (glycoprotein, sheep testis isoenzyme)"
+    },
+    {
+        "Drug ID":"DB00070",
+        "Synonym":"Hyaluronidase (ovine)"
+    },
+    {
+        "Drug ID":"DB00070",
+        "Synonym":"Hyaluronidase (sheep testis isoenzyme)"
+    },
+    {
+        "Drug ID":"DB00070",
+        "Synonym":"Hyaluronidase, ovine"
+    },
+    {
+        "Drug ID":"DB00070",
+        "Synonym":"Ovine hyaluronidase"
+    },
+    {
+        "Drug ID":"DB00071",
+        "Synonym":"Insulin (pork)"
+    },
+    {
+        "Drug ID":"DB00071",
+        "Synonym":"Insulin porcine"
+    },
+    {
+        "Drug ID":"DB00071",
+        "Synonym":"Insulin purified porcine"
+    },
+    {
+        "Drug ID":"DB00071",
+        "Synonym":"Insulin purified pork"
+    },
+    {
+        "Drug ID":"DB00071",
+        "Synonym":"Insulin, porcine"
+    },
+    {
+        "Drug ID":"DB00071",
+        "Synonym":"Insulin, regular, pork"
+    },
+    {
+        "Drug ID":"DB00071",
+        "Synonym":"Porcine insulin"
+    },
+    {
+        "Drug ID":"DB00072",
+        "Synonym":"RHUMAB HER2"
+    },
+    {
+        "Drug ID":"DB00072",
+        "Synonym":"Trastuzumab"
+    },
+    {
+        "Drug ID":"DB00072",
+        "Synonym":"trastuzumab-anns"
+    },
+    {
+        "Drug ID":"DB00072",
+        "Synonym":"trastuzumab-dkst"
+    },
+    {
+        "Drug ID":"DB00072",
+        "Synonym":"trastuzumab-dttb"
+    },
+    {
+        "Drug ID":"DB00072",
+        "Synonym":"trastuzumab-pkrb"
+    },
+    {
+        "Drug ID":"DB00072",
+        "Synonym":"trastuzumab-qyyp"
+    },
+    {
+        "Drug ID":"DB00073",
+        "Synonym":"Rituximab"
+    },
+    {
+        "Drug ID":"DB00073",
+        "Synonym":"rituximab-abbs"
+    },
+    {
+        "Drug ID":"DB00073",
+        "Synonym":"rituximab-arrx"
+    },
+    {
+        "Drug ID":"DB00073",
+        "Synonym":"rituximab-pvvr"
+    },
+    {
+        "Drug ID":"DB00074",
+        "Synonym":"Basiliximab"
+    },
+    {
+        "Drug ID":"DB00075",
+        "Synonym":"Anti-CD3"
+    },
+    {
+        "Drug ID":"DB00075",
+        "Synonym":"Muromonab-CD3"
+    },
+    {
+        "Drug ID":"DB00076",
+        "Synonym":"Digitalis antitoxin"
+    },
+    {
+        "Drug ID":"DB00076",
+        "Synonym":"Digoxin Immune Fab, Ovine"
+    },
+    {
+        "Drug ID":"DB00076",
+        "Synonym":"Digoxin-specific Antibody Fragments"
+    },
+    {
+        "Drug ID":"DB00076",
+        "Synonym":"Ovine digoxin immune fab"
+    },
+    {
+        "Drug ID":"DB00078",
+        "Synonym":"Ibritumomab"
+    },
+    {
+        "Drug ID":"DB00078",
+        "Synonym":"Ibritumomab tiuxetan"
+    },
+    {
+        "Drug ID":"DB00078",
+        "Synonym":"mAb Murine (IGG1) Anti P19437 (CD20_MOUSE)"
+    },
+    {
+        "Drug ID":"DB00080",
+        "Synonym":"Daptomicina"
+    },
+    {
+        "Drug ID":"DB00080",
+        "Synonym":"Daptomycin"
+    },
+    {
+        "Drug ID":"DB00080",
+        "Synonym":"Daptomycine"
+    },
+    {
+        "Drug ID":"DB00080",
+        "Synonym":"Daptomycinum"
+    },
+    {
+        "Drug ID":"DB00081",
+        "Synonym":"Tositumomab"
+    },
+    {
+        "Drug ID":"DB00082",
+        "Synonym":"Pegvisomant"
+    },
+    {
+        "Drug ID":"DB00083",
+        "Synonym":"AbobotulinumtoxinA"
+    },
+    {
+        "Drug ID":"DB00083",
+        "Synonym":"Botulinum A neurotoxin"
+    },
+    {
+        "Drug ID":"DB00083",
+        "Synonym":"Botulinum antitoxin type A"
+    },
+    {
+        "Drug ID":"DB00083",
+        "Synonym":"Botulinum toxin A"
+    },
+    {
+        "Drug ID":"DB00083",
+        "Synonym":"Botulinum toxin type A"
+    },
+    {
+        "Drug ID":"DB00083",
+        "Synonym":"BTX-A"
+    },
+    {
+        "Drug ID":"DB00083",
+        "Synonym":"EvabotulinumtoxinA"
+    },
+    {
+        "Drug ID":"DB00083",
+        "Synonym":"IncobotulinumtoxinA"
+    },
+    {
+        "Drug ID":"DB00083",
+        "Synonym":"OnabotulinumtoxinA"
+    },
+    {
+        "Drug ID":"DB00083",
+        "Synonym":"Prabotulinumtoxin A"
+    },
+    {
+        "Drug ID":"DB00083",
+        "Synonym":"Toxina botulínica A"
+    },
+    {
+        "Drug ID":"DB00083",
+        "Synonym":"Toxine botulinique A"
+    },
+    {
+        "Drug ID":"DB00085",
+        "Synonym":"Pancrealipase"
+    },
+    {
+        "Drug ID":"DB00085",
+        "Synonym":"Pancreatic extract pancrelipase"
+    },
+    {
+        "Drug ID":"DB00085",
+        "Synonym":"Pancreatic protease"
+    },
+    {
+        "Drug ID":"DB00085",
+        "Synonym":"Pancreatin"
+    },
+    {
+        "Drug ID":"DB00085",
+        "Synonym":"Pancreatinum"
+    },
+    {
+        "Drug ID":"DB00085",
+        "Synonym":"Pancrelipase"
+    },
+    {
+        "Drug ID":"DB00085",
+        "Synonym":"Pancrelipase (amylase;lipase;protease)"
+    },
+    {
+        "Drug ID":"DB00086",
+        "Synonym":"Estreptoquinasa"
+    },
+    {
+        "Drug ID":"DB00086",
+        "Synonym":"Streptochinasi"
+    },
+    {
+        "Drug ID":"DB00086",
+        "Synonym":"Streptococcal fibrinolysin"
+    },
+    {
+        "Drug ID":"DB00086",
+        "Synonym":"Streptokinase"
+    },
+    {
+        "Drug ID":"DB00086",
+        "Synonym":"Streptokinasum"
+    },
+    {
+        "Drug ID":"DB00087",
+        "Synonym":"Alemtuzumab"
+    },
+    {
+        "Drug ID":"DB00088",
+        "Synonym":"Alglucerase"
+    },
+    {
+        "Drug ID":"DB00089",
+        "Synonym":"(111In)-Capromab pendetide"
+    },
+    {
+        "Drug ID":"DB00089",
+        "Synonym":"Capromab pendetide"
+    },
+    {
+        "Drug ID":"DB00089",
+        "Synonym":"Indium (111In) capromab pendetide"
+    },
+    {
+        "Drug ID":"DB00089",
+        "Synonym":"Indium 111 Capromab Pendetide"
+    },
+    {
+        "Drug ID":"DB00089",
+        "Synonym":"Indium In 111 capromab pendetide"
+    },
+    {
+        "Drug ID":"DB00090",
+        "Synonym":"alpha-L-Idosiduronase"
+    },
+    {
+        "Drug ID":"DB00090",
+        "Synonym":"Human Recombinant alpha-L-iduronidase"
+    },
+    {
+        "Drug ID":"DB00090",
+        "Synonym":"Laronidasa"
+    },
+    {
+        "Drug ID":"DB00090",
+        "Synonym":"Laronidase"
+    },
+    {
+        "Drug ID":"DB00090",
+        "Synonym":"Laronidase (genetical recombination)"
+    },
+    {
+        "Drug ID":"DB00091",
+        "Synonym":"Ciclosporin"
+    },
+    {
+        "Drug ID":"DB00091",
+        "Synonym":"Ciclosporina"
+    },
+    {
+        "Drug ID":"DB00091",
+        "Synonym":"Ciclosporine"
+    },
+    {
+        "Drug ID":"DB00091",
+        "Synonym":"Ciclosporinum"
+    },
+    {
+        "Drug ID":"DB00091",
+        "Synonym":"CsA"
+    },
+    {
+        "Drug ID":"DB00091",
+        "Synonym":"CyA"
+    },
+    {
+        "Drug ID":"DB00091",
+        "Synonym":"Cyclosporin"
+    },
+    {
+        "Drug ID":"DB00091",
+        "Synonym":"Cyclosporin A"
+    },
+    {
+        "Drug ID":"DB00091",
+        "Synonym":"Cyclosporine"
+    },
+    {
+        "Drug ID":"DB00092",
+        "Synonym":"Alefacept"
+    },
+    {
+        "Drug ID":"DB00093",
+        "Synonym":"2-(L-phenylalanine)-8-L-lysinevasopressin"
+    },
+    {
+        "Drug ID":"DB00093",
+        "Synonym":"Felipresina"
+    },
+    {
+        "Drug ID":"DB00093",
+        "Synonym":"Felypressin"
+    },
+    {
+        "Drug ID":"DB00093",
+        "Synonym":"Felypressine"
+    },
+    {
+        "Drug ID":"DB00093",
+        "Synonym":"Felypressinum"
+    },
+    {
+        "Drug ID":"DB00093",
+        "Synonym":"PLV-2"
+    },
+    {
+        "Drug ID":"DB00094",
+        "Synonym":"Follitropin human"
+    },
+    {
+        "Drug ID":"DB00094",
+        "Synonym":"Urofollitrophin"
+    },
+    {
+        "Drug ID":"DB00094",
+        "Synonym":"Urofollitropin"
+    },
+    {
+        "Drug ID":"DB00095",
+        "Synonym":"anti-CD11a"
+    },
+    {
+        "Drug ID":"DB00095",
+        "Synonym":"antiCD11 alpha"
+    },
+    {
+        "Drug ID":"DB00095",
+        "Synonym":"Efalizumab"
+    },
+    {
+        "Drug ID":"DB00097",
+        "Synonym":"Choriogonadotropin alfa"
+    },
+    {
+        "Drug ID":"DB00097",
+        "Synonym":"Choriogonadotropin alpha"
+    },
+    {
+        "Drug ID":"DB00097",
+        "Synonym":"Chorionic gonadotropin (recombinant)"
+    },
+    {
+        "Drug ID":"DB00098",
+        "Synonym":"Anti-human thymocyte immunoglobulin, rabbit"
+    },
+    {
+        "Drug ID":"DB00098",
+        "Synonym":"Anti-T-lymphocyte immune globulin, rabbit"
+    },
+    {
+        "Drug ID":"DB00098",
+        "Synonym":"Anti-thymocyte globulin (rabbit)"
+    },
+    {
+        "Drug ID":"DB00098",
+        "Synonym":"Anti-thymocyte globulin rabbit"
+    },
+    {
+        "Drug ID":"DB00098",
+        "Synonym":"Antithymocyte immunoglobulin"
+    },
+    {
+        "Drug ID":"DB00098",
+        "Synonym":"Lapine T-lymphocyte immune globulin"
+    },
+    {
+        "Drug ID":"DB00098",
+        "Synonym":"Rabbit anti-human thymocyte globulin"
+    },
+    {
+        "Drug ID":"DB00098",
+        "Synonym":"Rabbit anti-human thymocyte globulin (rATG)"
+    },
+    {
+        "Drug ID":"DB00098",
+        "Synonym":"Rabbit anti-human thymocyte immunoglobulin"
+    },
+    {
+        "Drug ID":"DB00098",
+        "Synonym":"Rabbit anti-thymocyte immunoglobulin"
+    },
+    {
+        "Drug ID":"DB00098",
+        "Synonym":"Rabbit antithymocyte globulin"
+    },
+    {
+        "Drug ID":"DB00098",
+        "Synonym":"Rabbit ATG"
+    },
+    {
+        "Drug ID":"DB00098",
+        "Synonym":"rATG"
+    },
+    {
+        "Drug ID":"DB00098",
+        "Synonym":"Thymoglobulin"
+    },
+    {
+        "Drug ID":"DB00098",
+        "Synonym":"Thymoglobuline"
+    },
+    {
+        "Drug ID":"DB00099",
+        "Synonym":"Filgrastim"
+    },
+    {
+        "Drug ID":"DB00099",
+        "Synonym":"Filgrastim-aafi"
+    },
+    {
+        "Drug ID":"DB00099",
+        "Synonym":"Filgrastim-sndz"
+    },
+    {
+        "Drug ID":"DB00099",
+        "Synonym":"G-CSF "
+    },
+    {
+        "Drug ID":"DB00099",
+        "Synonym":"Granulocyte Colony Stimulating Factor "
+    },
+    {
+        "Drug ID":"DB00099",
+        "Synonym":"Tbo-filgrastim"
+    },
+    {
+        "Drug ID":"DB00100",
+        "Synonym":"Coagulation factor IX (recombinant)"
+    },
+    {
+        "Drug ID":"DB00100",
+        "Synonym":"Coagulation factor IX recombinant human"
+    },
+    {
+        "Drug ID":"DB00100",
+        "Synonym":"Coagulation factor IX, recombinant"
+    },
+    {
+        "Drug ID":"DB00100",
+        "Synonym":"Factor IX (Recombinant)"
+    },
+    {
+        "Drug ID":"DB00100",
+        "Synonym":"nonacog alfa"
+    },
+    {
+        "Drug ID":"DB00100",
+        "Synonym":"nonacog gamma"
+    },
+    {
+        "Drug ID":"DB00100",
+        "Synonym":"Recombinant factor IX"
+    },
+    {
+        "Drug ID":"DB00102",
+        "Synonym":"Becaplermin"
+    },
+    {
+        "Drug ID":"DB00102",
+        "Synonym":"PDGF-2"
+    },
+    {
+        "Drug ID":"DB00102",
+        "Synonym":"PDGF-BB"
+    },
+    {
+        "Drug ID":"DB00102",
+        "Synonym":"PDGFB"
+    },
+    {
+        "Drug ID":"DB00102",
+        "Synonym":"Platelet-derived growth factor BB, recombinant"
+    },
+    {
+        "Drug ID":"DB00102",
+        "Synonym":"Platelet-derived growth factor beta polypeptide"
+    },
+    {
+        "Drug ID":"DB00102",
+        "Synonym":"Recombinant platelet-derived growth factor BB"
+    },
+    {
+        "Drug ID":"DB00102",
+        "Synonym":"rhPDGF-BB"
+    },
+    {
+        "Drug ID":"DB00102",
+        "Synonym":"rPDGF-BB"
+    },
+    {
+        "Drug ID":"DB00102",
+        "Synonym":"SH-POLYPEPTIDE-59"
+    },
+    {
+        "Drug ID":"DB00103",
+        "Synonym":"Agalsidasa beta"
+    },
+    {
+        "Drug ID":"DB00103",
+        "Synonym":"Agalsidase beta"
+    },
+    {
+        "Drug ID":"DB00103",
+        "Synonym":"Agalsidase beta (genetical recombination)"
+    },
+    {
+        "Drug ID":"DB00104",
+        "Synonym":"Octreotida"
+    },
+    {
+        "Drug ID":"DB00104",
+        "Synonym":"Octreotide"
+    },
+    {
+        "Drug ID":"DB00104",
+        "Synonym":"Octreotidum"
+    },
+    {
+        "Drug ID":"DB00104",
+        "Synonym":"Octrotide"
+    },
+    {
+        "Drug ID":"DB00105",
+        "Synonym":"Interferon alfa-2b"
+    },
+    {
+        "Drug ID":"DB00105",
+        "Synonym":"Interferon alfa-2b (recombinant)"
+    },
+    {
+        "Drug ID":"DB00105",
+        "Synonym":"Interferon alfa-2b, recombinant"
+    },
+    {
+        "Drug ID":"DB00105",
+        "Synonym":"Interferon alpha-2B"
+    },
+    {
+        "Drug ID":"DB00105",
+        "Synonym":"Interferon α-2b"
+    },
+    {
+        "Drug ID":"DB00105",
+        "Synonym":"Intron (Interferon α2b)"
+    },
+    {
+        "Drug ID":"DB00105",
+        "Synonym":"Intron A"
+    },
+    {
+        "Drug ID":"DB00105",
+        "Synonym":"Intron A (Interferon α2b)"
+    },
+    {
+        "Drug ID":"DB00105",
+        "Synonym":"r-INF-alpha"
+    },
+    {
+        "Drug ID":"DB00105",
+        "Synonym":"rIFN-alpha-2b"
+    },
+    {
+        "Drug ID":"DB00106",
+        "Synonym":"Abarelix"
+    },
+    {
+        "Drug ID":"DB00107",
+        "Synonym":"Oxitocina"
+    },
+    {
+        "Drug ID":"DB00107",
+        "Synonym":"Oxytocin"
+    },
+    {
+        "Drug ID":"DB00108",
+        "Synonym":"Anti-alpha4 integrin"
+    },
+    {
+        "Drug ID":"DB00108",
+        "Synonym":"Anti-VLA4"
+    },
+    {
+        "Drug ID":"DB00108",
+        "Synonym":"IMMUNOGLOBULIN G4 (HUMAN-MOUSE MONOCLONAL AN100226 4-CHAIN ANTI-HUMAN INTEGRIN 4), DISULFIDE WITH HUMAN-MOUSE MONOCLONAL AN100226 LIGHT CHAIN, DIMER"
+    },
+    {
+        "Drug ID":"DB00108",
+        "Synonym":"IMMUNOGLOBULIN G4 (HUMAN-MOUSE MONOCLONAL AN100226 4-CHAIN ANTI-HUMAN INTEGRIN 4), DISULPHIDE WITH HUMAN-MOUSE MONOCLONAL AN100226 LIGHT CHAIN, DIMER"
+    },
+    {
+        "Drug ID":"DB00108",
+        "Synonym":"Natalizumab"
+    }
+]

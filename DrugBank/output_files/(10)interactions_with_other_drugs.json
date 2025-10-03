@@ -1,0 +1,702 @@
+[
+    {
+        "Drug ID":"DB00001",
+        "Drug Name":"Lepirudin",
+        "Interaction Drug ID":"DB14713",
+        "Interaction Drug Name":"Inotersen",
+        "Description":"The risk or severity of thrombocytopenia can be increased when Inotersen is combined with Lepirudin."
+    },
+    {
+        "Drug ID":"DB00002",
+        "Drug Name":"Cetuximab",
+        "Interaction Drug ID":"DB14922",
+        "Interaction Drug Name":"Tislelizumab",
+        "Description":"The risk or severity of adverse effects can be increased when Cetuximab is combined with Tislelizumab."
+    },
+    {
+        "Drug ID":"DB00003",
+        "Drug Name":"Dornase alfa",
+        "Interaction Drug ID":"DB14922",
+        "Interaction Drug Name":"Tislelizumab",
+        "Description":"The risk or severity of adverse effects can be increased when Cetuximab is combined with Tislelizumab."
+    },
+    {
+        "Drug ID":"DB00004",
+        "Drug Name":"Denileukin diftitox",
+        "Interaction Drug ID":"DB14766",
+        "Interaction Drug Name":"Etrasimod",
+        "Description":"The risk or severity of immunosuppression can be increased when Denileukin diftitox is combined with Etrasimod."
+    },
+    {
+        "Drug ID":"DB00005",
+        "Drug Name":"Etanercept",
+        "Interaction Drug ID":"DB11995",
+        "Interaction Drug Name":"Avatrombopag",
+        "Description":"The metabolism of Avatrombopag can be increased when combined with Etanercept."
+    },
+    {
+        "Drug ID":"DB00006",
+        "Drug Name":"Bivalirudin",
+        "Interaction Drug ID":"DB14713",
+        "Interaction Drug Name":"Inotersen",
+        "Description":"The risk or severity of thrombocytopenia can be increased when Inotersen is combined with Bivalirudin."
+    },
+    {
+        "Drug ID":"DB00007",
+        "Drug Name":"Leuprolide",
+        "Interaction Drug ID":"DB14766",
+        "Interaction Drug Name":"Etrasimod",
+        "Description":"The risk or severity of QTc prolongation and torsade de pointes can be increased when Etrasimod is combined with Leuprolide."
+    },
+    {
+        "Drug ID":"DB00008",
+        "Drug Name":"Peginterferon alfa-2a",
+        "Interaction Drug ID":"DB18705",
+        "Interaction Drug Name":"SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion heterodimer (B.1.351-B.1.1.7 strains)",
+        "Description":"The therapeutic efficacy of SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion heterodimer (B.1.351-B.1.1.7 strains) can be decreased when used in combination with Peginterferon alfa-2a."
+    },
+    {
+        "Drug ID":"DB00009",
+        "Drug Name":"Alteplase",
+        "Interaction Drug ID":"DB14713",
+        "Interaction Drug Name":"Inotersen",
+        "Description":"The risk or severity of thrombocytopenia can be increased when Inotersen is combined with Alteplase."
+    },
+    {
+        "Drug ID":"DB00010",
+        "Drug Name":"Sermorelin",
+        "Interaction Drug ID":"DB14713",
+        "Interaction Drug Name":"Inotersen",
+        "Description":"The risk or severity of thrombocytopenia can be increased when Inotersen is combined with Alteplase."
+    },
+    {
+        "Drug ID":"DB00011",
+        "Drug Name":"Interferon alfa-n1",
+        "Interaction Drug ID":"DB18705",
+        "Interaction Drug Name":"SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion heterodimer (B.1.351-B.1.1.7 strains)",
+        "Description":"The therapeutic efficacy of SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion heterodimer (B.1.351-B.1.1.7 strains) can be decreased when used in combination with Interferon alfa-n1."
+    },
+    {
+        "Drug ID":"DB00012",
+        "Drug Name":"Darbepoetin alfa",
+        "Interaction Drug ID":"DB06243",
+        "Interaction Drug Name":"Eflornithine",
+        "Description":"The risk or severity of Thrombosis can be increased when Darbepoetin alfa is combined with Eflornithine."
+    },
+    {
+        "Drug ID":"DB00013",
+        "Drug Name":"Urokinase",
+        "Interaction Drug ID":"DB14713",
+        "Interaction Drug Name":"Inotersen",
+        "Description":"The risk or severity of thrombocytopenia can be increased when Inotersen is combined with Urokinase."
+    },
+    {
+        "Drug ID":"DB00014",
+        "Drug Name":"Goserelin",
+        "Interaction Drug ID":"DB14766",
+        "Interaction Drug Name":"Etrasimod",
+        "Description":"The risk or severity of QTc prolongation and torsade de pointes can be increased when Etrasimod is combined with Goserelin."
+    },
+    {
+        "Drug ID":"DB00015",
+        "Drug Name":"Reteplase",
+        "Interaction Drug ID":"DB14713",
+        "Interaction Drug Name":"Inotersen",
+        "Description":"The risk or severity of thrombocytopenia can be increased when Inotersen is combined with Reteplase."
+    },
+    {
+        "Drug ID":"DB00016",
+        "Drug Name":"Erythropoietin",
+        "Interaction Drug ID":"DB06243",
+        "Interaction Drug Name":"Eflornithine",
+        "Description":"The risk or severity of Thrombosis can be increased when Erythropoietin is combined with Eflornithine."
+    },
+    {
+        "Drug ID":"DB00017",
+        "Drug Name":"Salmon calcitonin",
+        "Interaction Drug ID":"DB16826",
+        "Interaction Drug Name":"Repotrectinib",
+        "Description":"The therapeutic efficacy of Salmon calcitonin can be decreased when used in combination with Repotrectinib."
+    },
+    {
+        "Drug ID":"DB00018",
+        "Drug Name":"Interferon alfa-n3",
+        "Interaction Drug ID":"DB18705",
+        "Interaction Drug Name":"SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion heterodimer (B.1.351-B.1.1.7 strains)",
+        "Description":"The therapeutic efficacy of SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion heterodimer (B.1.351-B.1.1.7 strains) can be decreased when used in combination with Interferon alfa-n3."
+    },
+    {
+        "Drug ID":"DB00019",
+        "Drug Name":"Pegfilgrastim",
+        "Interaction Drug ID":"DB16007",
+        "Interaction Drug Name":"Rurioctocog alfa pegol",
+        "Description":"The therapeutic efficacy of Rurioctocog alfa pegol can be decreased when used in combination with Pegfilgrastim."
+    },
+    {
+        "Drug ID":"DB00020",
+        "Drug Name":"Sargramostim",
+        "Interaction Drug ID":"DB13374",
+        "Interaction Drug Name":"Vincamine",
+        "Description":"The risk or severity of peripheral neuropathy can be increased when Sargramostim is combined with Vincamine."
+    },
+    {
+        "Drug ID":"DB00022",
+        "Drug Name":"Peginterferon alfa-2b",
+        "Interaction Drug ID":"DB11995",
+        "Interaction Drug Name":"Avatrombopag",
+        "Description":"The metabolism of Avatrombopag can be increased when combined with Peginterferon alfa-2b."
+    },
+    {
+        "Drug ID":"DB00023",
+        "Drug Name":"Asparaginase Escherichia coli",
+        "Interaction Drug ID":"DB14766",
+        "Interaction Drug Name":"Etrasimod",
+        "Description":"The risk or severity of immunosuppression can be increased when Asparaginase Escherichia coli is combined with Etrasimod."
+    },
+    {
+        "Drug ID":"DB00024",
+        "Drug Name":"Thyrotropin alfa",
+        "Interaction Drug ID":"DB16826",
+        "Interaction Drug Name":"Repotrectinib",
+        "Description":"The therapeutic efficacy of Thyrotropin alfa can be decreased when used in combination with Repotrectinib."
+    },
+    {
+        "Drug ID":"DB00025",
+        "Drug Name":"Antihemophilic factor, human recombinant",
+        "Interaction Drug ID":"DB05361",
+        "Interaction Drug Name":"SR-123781A",
+        "Description":"The therapeutic efficacy of Antihemophilic factor, human recombinant can be decreased when used in combination with SR-123781A."
+    },
+    {
+        "Drug ID":"DB00026",
+        "Drug Name":"Anakinra",
+        "Interaction Drug ID":"DB11995",
+        "Interaction Drug Name":"Avatrombopag",
+        "Description":"The metabolism of Avatrombopag can be increased when combined with Anakinra."
+    },
+    {
+        "Drug ID":"DB00027",
+        "Drug Name":"Gramicidin D",
+        "Interaction Drug ID":"DB17743",
+        "Interaction Drug Name":"Fecal microbiota",
+        "Description":"The therapeutic efficacy of Fecal microbiota can be decreased when used in combination with Gramicidin D."
+    },
+    {
+        "Drug ID":"DB00028",
+        "Drug Name":"Human immunoglobulin G",
+        "Interaction Drug ID":"DB14922",
+        "Interaction Drug Name":"Tislelizumab",
+        "Description":"The risk or severity of adverse effects can be increased when Human immunoglobulin G is combined with Tislelizumab."
+    },
+    {
+        "Drug ID":"DB00029",
+        "Drug Name":"Anistreplase",
+        "Interaction Drug ID":"DB14713",
+        "Interaction Drug Name":"Inotersen",
+        "Description":"The risk or severity of thrombocytopenia can be increased when Inotersen is combined with Anistreplase."
+    },
+    {
+        "Drug ID":"DB00030",
+        "Drug Name":"Insulin human",
+        "Interaction Drug ID":"DB12500",
+        "Interaction Drug Name":"Fedratinib",
+        "Description":"The risk or severity of hypoglycemia can be increased when Fedratinib is combined with Insulin human."
+    },
+    {
+        "Drug ID":"DB00031",
+        "Drug Name":"Tenecteplase",
+        "Interaction Drug ID":"DB14713",
+        "Interaction Drug Name":"Inotersen",
+        "Description":"The risk or severity of thrombocytopenia can be increased when Inotersen is combined with Tenecteplase."
+    },
+    {
+        "Drug ID":"DB00032",
+        "Drug Name":"Menotropins",
+        "Interaction Drug ID":"DB14713",
+        "Interaction Drug Name":"Inotersen",
+        "Description":"The risk or severity of thrombocytopenia can be increased when Inotersen is combined with Tenecteplase."
+    },
+    {
+        "Drug ID":"DB00033",
+        "Drug Name":"Interferon gamma-1b",
+        "Interaction Drug ID":"DB18705",
+        "Interaction Drug Name":"SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion heterodimer (B.1.351-B.1.1.7 strains)",
+        "Description":"The therapeutic efficacy of SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion heterodimer (B.1.351-B.1.1.7 strains) can be decreased when used in combination with Interferon gamma-1b."
+    },
+    {
+        "Drug ID":"DB00034",
+        "Drug Name":"Interferon alfa-2a",
+        "Interaction Drug ID":"DB18705",
+        "Interaction Drug Name":"SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion heterodimer (B.1.351-B.1.1.7 strains)",
+        "Description":"The therapeutic efficacy of SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion heterodimer (B.1.351-B.1.1.7 strains) can be decreased when used in combination with Interferon alfa-2a."
+    },
+    {
+        "Drug ID":"DB00035",
+        "Drug Name":"Desmopressin",
+        "Interaction Drug ID":"DB00755",
+        "Interaction Drug Name":"Tretinoin",
+        "Description":"The risk or severity of elevated intracranial pressure can be increased when Desmopressin is combined with Tretinoin."
+    },
+    {
+        "Drug ID":"DB00036",
+        "Drug Name":"Coagulation factor VIIa Recombinant Human",
+        "Interaction Drug ID":"DB05361",
+        "Interaction Drug Name":"SR-123781A",
+        "Description":"The therapeutic efficacy of Coagulation factor VIIa Recombinant Human can be decreased when used in combination with SR-123781A."
+    },
+    {
+        "Drug ID":"DB00038",
+        "Drug Name":"Oprelvekin",
+        "Interaction Drug ID":"DB05361",
+        "Interaction Drug Name":"SR-123781A",
+        "Description":"The therapeutic efficacy of Coagulation factor VIIa Recombinant Human can be decreased when used in combination with SR-123781A."
+    },
+    {
+        "Drug ID":"DB00039",
+        "Drug Name":"Palifermin",
+        "Interaction Drug ID":"DB17472",
+        "Interaction Drug Name":"Pirtobrutinib",
+        "Description":"The therapeutic efficacy of Palifermin can be decreased when used in combination with Pirtobrutinib."
+    },
+    {
+        "Drug ID":"DB00040",
+        "Drug Name":"Glucagon",
+        "Interaction Drug ID":"DB13913",
+        "Interaction Drug Name":"Belladonna",
+        "Description":"Belladonna may increase the gastrointestinal motility reducing activities of Glucagon."
+    },
+    {
+        "Drug ID":"DB00041",
+        "Drug Name":"Aldesleukin",
+        "Interaction Drug ID":"DB18705",
+        "Interaction Drug Name":"SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion heterodimer (B.1.351-B.1.1.7 strains)",
+        "Description":"The therapeutic efficacy of SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion heterodimer (B.1.351-B.1.1.7 strains) can be decreased when used in combination with Aldesleukin."
+    },
+    {
+        "Drug ID":"DB00042",
+        "Drug Name":"Botulinum toxin type B",
+        "Interaction Drug ID":"DB00719",
+        "Interaction Drug Name":"Azatadine",
+        "Description":"The risk or severity of adverse effects can be increased when Azatadine is combined with Botulinum toxin type B."
+    },
+    {
+        "Drug ID":"DB00043",
+        "Drug Name":"Omalizumab",
+        "Interaction Drug ID":"DB14922",
+        "Interaction Drug Name":"Tislelizumab",
+        "Description":"The risk or severity of adverse effects can be increased when Omalizumab is combined with Tislelizumab."
+    },
+    {
+        "Drug ID":"DB00044",
+        "Drug Name":"Lutropin alfa",
+        "Interaction Drug ID":"DB14922",
+        "Interaction Drug Name":"Tislelizumab",
+        "Description":"The risk or severity of adverse effects can be increased when Omalizumab is combined with Tislelizumab."
+    },
+    {
+        "Drug ID":"DB00045",
+        "Drug Name":"Lyme disease vaccine (recombinant OspA)",
+        "Interaction Drug ID":"DB14922",
+        "Interaction Drug Name":"Tislelizumab",
+        "Description":"The risk or severity of adverse effects can be increased when Omalizumab is combined with Tislelizumab."
+    },
+    {
+        "Drug ID":"DB00046",
+        "Drug Name":"Insulin lispro",
+        "Interaction Drug ID":"DB12500",
+        "Interaction Drug Name":"Fedratinib",
+        "Description":"The risk or severity of hypoglycemia can be increased when Fedratinib is combined with Insulin lispro."
+    },
+    {
+        "Drug ID":"DB00047",
+        "Drug Name":"Insulin glargine",
+        "Interaction Drug ID":"DB12500",
+        "Interaction Drug Name":"Fedratinib",
+        "Description":"The risk or severity of hypoglycemia can be increased when Fedratinib is combined with Insulin glargine."
+    },
+    {
+        "Drug ID":"DB00048",
+        "Drug Name":"Collagenase clostridium histolyticum",
+        "Interaction Drug ID":"DB13264",
+        "Interaction Drug Name":"Penimepicycline",
+        "Description":"The therapeutic efficacy of Collagenase clostridium histolyticum can be decreased when used in combination with Penimepicycline."
+    },
+    {
+        "Drug ID":"DB00049",
+        "Drug Name":"Rasburicase",
+        "Interaction Drug ID":"DB15861",
+        "Interaction Drug Name":"Buthiazide",
+        "Description":"The therapeutic efficacy of Rasburicase can be decreased when used in combination with Buthiazide."
+    },
+    {
+        "Drug ID":"DB00050",
+        "Drug Name":"Cetrorelix",
+        "Interaction Drug ID":"DB15861",
+        "Interaction Drug Name":"Buthiazide",
+        "Description":"The therapeutic efficacy of Rasburicase can be decreased when used in combination with Buthiazide."
+    },
+    {
+        "Drug ID":"DB00051",
+        "Drug Name":"Adalimumab",
+        "Interaction Drug ID":"DB11995",
+        "Interaction Drug Name":"Avatrombopag",
+        "Description":"The metabolism of Avatrombopag can be increased when combined with Adalimumab."
+    },
+    {
+        "Drug ID":"DB00052",
+        "Drug Name":"Somatotropin",
+        "Interaction Drug ID":"DB15669",
+        "Interaction Drug Name":"Fezolinetant",
+        "Description":"The metabolism of Fezolinetant can be increased when combined with Somatotropin."
+    },
+    {
+        "Drug ID":"DB00053",
+        "Drug Name":"Imiglucerase",
+        "Interaction Drug ID":"DB15669",
+        "Interaction Drug Name":"Fezolinetant",
+        "Description":"The metabolism of Fezolinetant can be increased when combined with Somatotropin."
+    },
+    {
+        "Drug ID":"DB00054",
+        "Drug Name":"Abciximab",
+        "Interaction Drug ID":"DB14713",
+        "Interaction Drug Name":"Inotersen",
+        "Description":"The risk or severity of thrombocytopenia can be increased when Inotersen is combined with Abciximab."
+    },
+    {
+        "Drug ID":"DB00055",
+        "Drug Name":"Drotrecogin alfa",
+        "Interaction Drug ID":"DB14713",
+        "Interaction Drug Name":"Inotersen",
+        "Description":"The risk or severity of thrombocytopenia can be increased when Inotersen is combined with Drotrecogin alfa."
+    },
+    {
+        "Drug ID":"DB00056",
+        "Drug Name":"Gemtuzumab ozogamicin",
+        "Interaction Drug ID":"DB14922",
+        "Interaction Drug Name":"Tislelizumab",
+        "Description":"The risk or severity of adverse effects can be increased when Gemtuzumab ozogamicin is combined with Tislelizumab."
+    },
+    {
+        "Drug ID":"DB00057",
+        "Drug Name":"Indium In-111 satumomab pendetide",
+        "Interaction Drug ID":"DB14922",
+        "Interaction Drug Name":"Tislelizumab",
+        "Description":"The risk or severity of adverse effects can be increased when Indium In-111 satumomab pendetide is combined with Tislelizumab."
+    },
+    {
+        "Drug ID":"DB00058",
+        "Drug Name":"Alpha-1-proteinase inhibitor",
+        "Interaction Drug ID":"DB16007",
+        "Interaction Drug Name":"Rurioctocog alfa pegol",
+        "Description":"Alpha-1-proteinase inhibitor may increase the thrombogenic activities of Rurioctocog alfa pegol."
+    },
+    {
+        "Drug ID":"DB00059",
+        "Drug Name":"Pegaspargase",
+        "Interaction Drug ID":"DB18705",
+        "Interaction Drug Name":"SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion heterodimer (B.1.351-B.1.1.7 strains)",
+        "Description":"The therapeutic efficacy of SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion heterodimer (B.1.351-B.1.1.7 strains) can be decreased when used in combination with Pegaspargase."
+    },
+    {
+        "Drug ID":"DB00060",
+        "Drug Name":"Interferon beta-1a",
+        "Interaction Drug ID":"DB18701",
+        "Interaction Drug Name":"Chikungunya vaccine (live, attenuated)",
+        "Description":"The therapeutic efficacy of Chikungunya vaccine (live, attenuated) can be decreased when used in combination with Interferon beta-1a."
+    },
+    {
+        "Drug ID":"DB00061",
+        "Drug Name":"Pegademase",
+        "Interaction Drug ID":"DB16007",
+        "Interaction Drug Name":"Rurioctocog alfa pegol",
+        "Description":"The therapeutic efficacy of Rurioctocog alfa pegol can be decreased when used in combination with Pegademase."
+    },
+    {
+        "Drug ID":"DB00062",
+        "Drug Name":"Albumin human",
+        "Interaction Drug ID":"DB16007",
+        "Interaction Drug Name":"Rurioctocog alfa pegol",
+        "Description":"The therapeutic efficacy of Rurioctocog alfa pegol can be decreased when used in combination with Pegademase."
+    },
+    {
+        "Drug ID":"DB00063",
+        "Drug Name":"Eptifibatide",
+        "Interaction Drug ID":"DB14713",
+        "Interaction Drug Name":"Inotersen",
+        "Description":"The risk or severity of thrombocytopenia can be increased when Inotersen is combined with Eptifibatide."
+    },
+    {
+        "Drug ID":"DB00065",
+        "Drug Name":"Infliximab",
+        "Interaction Drug ID":"DB11995",
+        "Interaction Drug Name":"Avatrombopag",
+        "Description":"The metabolism of Avatrombopag can be increased when combined with Infliximab."
+    },
+    {
+        "Drug ID":"DB00066",
+        "Drug Name":"Follitropin",
+        "Interaction Drug ID":"DB16826",
+        "Interaction Drug Name":"Repotrectinib",
+        "Description":"The therapeutic efficacy of Follitropin can be decreased when used in combination with Repotrectinib."
+    },
+    {
+        "Drug ID":"DB00067",
+        "Drug Name":"Vasopressin",
+        "Interaction Drug ID":"DB01161",
+        "Interaction Drug Name":"Chloroprocaine",
+        "Description":"The risk or severity of adverse effects can be increased when Vasopressin is combined with Chloroprocaine."
+    },
+    {
+        "Drug ID":"DB00068",
+        "Drug Name":"Interferon beta-1b",
+        "Interaction Drug ID":"DB18705",
+        "Interaction Drug Name":"SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion heterodimer (B.1.351-B.1.1.7 strains)",
+        "Description":"The therapeutic efficacy of SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion heterodimer (B.1.351-B.1.1.7 strains) can be decreased when used in combination with Interferon beta-1b."
+    },
+    {
+        "Drug ID":"DB00069",
+        "Drug Name":"Interferon alfacon-1",
+        "Interaction Drug ID":"DB18705",
+        "Interaction Drug Name":"SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion heterodimer (B.1.351-B.1.1.7 strains)",
+        "Description":"The therapeutic efficacy of SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion heterodimer (B.1.351-B.1.1.7 strains) can be decreased when used in combination with Interferon alfacon-1."
+    },
+    {
+        "Drug ID":"DB00070",
+        "Drug Name":"Hyaluronidase (ovine)",
+        "Interaction Drug ID":"DB00737",
+        "Interaction Drug Name":"Meclizine",
+        "Description":"The therapeutic efficacy of Hyaluronidase (ovine) can be decreased when used in combination with Meclizine."
+    },
+    {
+        "Drug ID":"DB00071",
+        "Drug Name":"Insulin pork",
+        "Interaction Drug ID":"DB12500",
+        "Interaction Drug Name":"Fedratinib",
+        "Description":"The risk or severity of hypoglycemia can be increased when Fedratinib is combined with Insulin pork."
+    },
+    {
+        "Drug ID":"DB00072",
+        "Drug Name":"Trastuzumab",
+        "Interaction Drug ID":"DB14922",
+        "Interaction Drug Name":"Tislelizumab",
+        "Description":"The risk or severity of adverse effects can be increased when Trastuzumab is combined with Tislelizumab."
+    },
+    {
+        "Drug ID":"DB00073",
+        "Drug Name":"Rituximab",
+        "Interaction Drug ID":"DB14922",
+        "Interaction Drug Name":"Tislelizumab",
+        "Description":"The risk or severity of adverse effects can be increased when Rituximab is combined with Tislelizumab."
+    },
+    {
+        "Drug ID":"DB00074",
+        "Drug Name":"Basiliximab",
+        "Interaction Drug ID":"DB14922",
+        "Interaction Drug Name":"Tislelizumab",
+        "Description":"The risk or severity of adverse effects can be increased when Basiliximab is combined with Tislelizumab."
+    },
+    {
+        "Drug ID":"DB00075",
+        "Drug Name":"Muromonab",
+        "Interaction Drug ID":"DB14922",
+        "Interaction Drug Name":"Tislelizumab",
+        "Description":"The risk or severity of adverse effects can be increased when Muromonab is combined with Tislelizumab."
+    },
+    {
+        "Drug ID":"DB00076",
+        "Drug Name":"Digoxin Immune Fab (Ovine)",
+        "Interaction Drug ID":"DB14922",
+        "Interaction Drug Name":"Tislelizumab",
+        "Description":"The risk or severity of adverse effects can be increased when Digoxin Immune Fab (Ovine) is combined with Tislelizumab."
+    },
+    {
+        "Drug ID":"DB00078",
+        "Drug Name":"Ibritumomab tiuxetan",
+        "Interaction Drug ID":"DB14922",
+        "Interaction Drug Name":"Tislelizumab",
+        "Description":"The risk or severity of adverse effects can be increased when Ibritumomab tiuxetan is combined with Tislelizumab."
+    },
+    {
+        "Drug ID":"DB00080",
+        "Drug Name":"Daptomycin",
+        "Interaction Drug ID":"DB12005",
+        "Interaction Drug Name":"Nirogacestat",
+        "Description":"The serum concentration of Daptomycin can be increased when it is combined with Nirogacestat."
+    },
+    {
+        "Drug ID":"DB00081",
+        "Drug Name":"Tositumomab",
+        "Interaction Drug ID":"DB14922",
+        "Interaction Drug Name":"Tislelizumab",
+        "Description":"The risk or severity of adverse effects can be increased when Tositumomab is combined with Tislelizumab."
+    },
+    {
+        "Drug ID":"DB00082",
+        "Drug Name":"Pegvisomant",
+        "Interaction Drug ID":"DB06636",
+        "Interaction Drug Name":"Isavuconazonium",
+        "Description":"Pegvisomant may increase the neuromuscular blocking activities of Isavuconazonium."
+    },
+    {
+        "Drug ID":"DB00083",
+        "Drug Name":"Botulinum toxin type A",
+        "Interaction Drug ID":"DB15114",
+        "Interaction Drug Name":"Vamorolone",
+        "Description":"The risk or severity of myopathy and weakness can be increased when Botulinum toxin type A is combined with Vamorolone."
+    },
+    {
+        "Drug ID":"DB00085",
+        "Drug Name":"Pancrelipase",
+        "Interaction Drug ID":"DB15763",
+        "Interaction Drug Name":"Iron polymaltose",
+        "Description":"Pancrelipase can cause a decrease in the absorption of Iron polymaltose resulting in a reduced serum concentration and potentially a decrease in efficacy."
+    },
+    {
+        "Drug ID":"DB00086",
+        "Drug Name":"Streptokinase",
+        "Interaction Drug ID":"DB14713",
+        "Interaction Drug Name":"Inotersen",
+        "Description":"The risk or severity of thrombocytopenia can be increased when Inotersen is combined with Streptokinase."
+    },
+    {
+        "Drug ID":"DB00087",
+        "Drug Name":"Alemtuzumab",
+        "Interaction Drug ID":"DB14922",
+        "Interaction Drug Name":"Tislelizumab",
+        "Description":"The risk or severity of adverse effects can be increased when Alemtuzumab is combined with Tislelizumab."
+    },
+    {
+        "Drug ID":"DB00088",
+        "Drug Name":"Alglucerase",
+        "Interaction Drug ID":"DB14922",
+        "Interaction Drug Name":"Tislelizumab",
+        "Description":"The risk or severity of adverse effects can be increased when Alemtuzumab is combined with Tislelizumab."
+    },
+    {
+        "Drug ID":"DB00089",
+        "Drug Name":"Capromab pendetide",
+        "Interaction Drug ID":"DB14922",
+        "Interaction Drug Name":"Tislelizumab",
+        "Description":"The risk or severity of adverse effects can be increased when Capromab pendetide is combined with Tislelizumab."
+    },
+    {
+        "Drug ID":"DB00090",
+        "Drug Name":"Laronidase",
+        "Interaction Drug ID":"DB14922",
+        "Interaction Drug Name":"Tislelizumab",
+        "Description":"The risk or severity of adverse effects can be increased when Capromab pendetide is combined with Tislelizumab."
+    },
+    {
+        "Drug ID":"DB00091",
+        "Drug Name":"Cyclosporine",
+        "Interaction Drug ID":"DB11995",
+        "Interaction Drug Name":"Avatrombopag",
+        "Description":"The metabolism of Avatrombopag can be decreased when combined with Cyclosporine."
+    },
+    {
+        "Drug ID":"DB00092",
+        "Drug Name":"Alefacept",
+        "Interaction Drug ID":"DB18705",
+        "Interaction Drug Name":"SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion heterodimer (B.1.351-B.1.1.7 strains)",
+        "Description":"The therapeutic efficacy of SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion heterodimer (B.1.351-B.1.1.7 strains) can be decreased when used in combination with Alefacept."
+    },
+    {
+        "Drug ID":"DB00093",
+        "Drug Name":"Felypressin",
+        "Interaction Drug ID":"DB01161",
+        "Interaction Drug Name":"Chloroprocaine",
+        "Description":"The risk or severity of adverse effects can be increased when Felypressin is combined with Chloroprocaine."
+    },
+    {
+        "Drug ID":"DB00094",
+        "Drug Name":"Urofollitropin",
+        "Interaction Drug ID":"DB01161",
+        "Interaction Drug Name":"Chloroprocaine",
+        "Description":"The risk or severity of adverse effects can be increased when Felypressin is combined with Chloroprocaine."
+    },
+    {
+        "Drug ID":"DB00095",
+        "Drug Name":"Efalizumab",
+        "Interaction Drug ID":"DB14922",
+        "Interaction Drug Name":"Tislelizumab",
+        "Description":"The risk or severity of adverse effects can be increased when Efalizumab is combined with Tislelizumab."
+    },
+    {
+        "Drug ID":"DB00097",
+        "Drug Name":"Choriogonadotropin alfa",
+        "Interaction Drug ID":"DB14922",
+        "Interaction Drug Name":"Tislelizumab",
+        "Description":"The risk or severity of adverse effects can be increased when Efalizumab is combined with Tislelizumab."
+    },
+    {
+        "Drug ID":"DB00098",
+        "Drug Name":"Antithymocyte immunoglobulin (rabbit)",
+        "Interaction Drug ID":"DB14922",
+        "Interaction Drug Name":"Tislelizumab",
+        "Description":"The risk or severity of adverse effects can be increased when Antithymocyte immunoglobulin (rabbit) is combined with Tislelizumab."
+    },
+    {
+        "Drug ID":"DB00099",
+        "Drug Name":"Filgrastim",
+        "Interaction Drug ID":"DB13374",
+        "Interaction Drug Name":"Vincamine",
+        "Description":"The risk or severity of peripheral neuropathy can be increased when Filgrastim is combined with Vincamine."
+    },
+    {
+        "Drug ID":"DB00100",
+        "Drug Name":"Coagulation Factor IX (Recombinant)",
+        "Interaction Drug ID":"DB05361",
+        "Interaction Drug Name":"SR-123781A",
+        "Description":"The therapeutic efficacy of Coagulation Factor IX (Recombinant) can be decreased when used in combination with SR-123781A."
+    },
+    {
+        "Drug ID":"DB00102",
+        "Drug Name":"Becaplermin",
+        "Interaction Drug ID":"DB05361",
+        "Interaction Drug Name":"SR-123781A",
+        "Description":"The therapeutic efficacy of Coagulation Factor IX (Recombinant) can be decreased when used in combination with SR-123781A."
+    },
+    {
+        "Drug ID":"DB00103",
+        "Drug Name":"Agalsidase beta",
+        "Interaction Drug ID":"DB15874",
+        "Interaction Drug Name":"Agalsidase alfa",
+        "Description":"The therapeutic efficacy of Agalsidase beta can be decreased when used in combination with Agalsidase alfa."
+    },
+    {
+        "Drug ID":"DB00104",
+        "Drug Name":"Octreotide",
+        "Interaction Drug ID":"DB14766",
+        "Interaction Drug Name":"Etrasimod",
+        "Description":"The risk or severity of QTc prolongation and torsade de pointes can be increased when Etrasimod is combined with Octreotide."
+    },
+    {
+        "Drug ID":"DB00105",
+        "Drug Name":"Interferon alfa-2b",
+        "Interaction Drug ID":"DB18705",
+        "Interaction Drug Name":"SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion heterodimer (B.1.351-B.1.1.7 strains)",
+        "Description":"The therapeutic efficacy of SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion heterodimer (B.1.351-B.1.1.7 strains) can be decreased when used in combination with Interferon alfa-2b."
+    },
+    {
+        "Drug ID":"DB00106",
+        "Drug Name":"Abarelix",
+        "Interaction Drug ID":"DB18705",
+        "Interaction Drug Name":"SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion heterodimer (B.1.351-B.1.1.7 strains)",
+        "Description":"The therapeutic efficacy of SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion heterodimer (B.1.351-B.1.1.7 strains) can be decreased when used in combination with Interferon alfa-2b."
+    },
+    {
+        "Drug ID":"DB00107",
+        "Drug Name":"Oxytocin",
+        "Interaction Drug ID":"DB14766",
+        "Interaction Drug Name":"Etrasimod",
+        "Description":"The risk or severity of QTc prolongation and torsade de pointes can be increased when Etrasimod is combined with Oxytocin."
+    },
+    {
+        "Drug ID":"DB00108",
+        "Drug Name":"Natalizumab",
+        "Interaction Drug ID":"DB14922",
+        "Interaction Drug Name":"Tislelizumab",
+        "Description":"The risk or severity of adverse effects can be increased when Natalizumab is combined with Tislelizumab."
+    }
+]

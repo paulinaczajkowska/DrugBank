@@ -1,0 +1,174 @@
+[
+    {
+        "Pathway":"Lepirudin Action Pathway",
+        "Drugs":[
+            {
+                "Drugbank ID":"DB00001",
+                "Name":"Lepirudin"
+            },
+            {
+                "Drugbank ID":"DB01022",
+                "Name":"Phylloquinone"
+            },
+            {
+                "Drugbank ID":"DB01373",
+                "Name":"Calcium"
+            }
+        ]
+    },
+    {
+        "Pathway":"Cetuximab Action Pathway",
+        "Drugs":[
+            {
+                "Drugbank ID":"DB00002",
+                "Name":"Cetuximab"
+            }
+        ]
+    },
+    {
+        "Pathway":"Bivalirudin Action Pathway",
+        "Drugs":[
+            {
+                "Drugbank ID":"DB00006",
+                "Name":"Bivalirudin"
+            },
+            {
+                "Drugbank ID":"DB01022",
+                "Name":"Phylloquinone"
+            },
+            {
+                "Drugbank ID":"DB01373",
+                "Name":"Calcium"
+            }
+        ]
+    },
+    {
+        "Pathway":"Alteplase Action Pathway",
+        "Drugs":[
+            {
+                "Drugbank ID":"DB00009",
+                "Name":"Alteplase"
+            },
+            {
+                "Drugbank ID":"DB01022",
+                "Name":"Phylloquinone"
+            },
+            {
+                "Drugbank ID":"DB01373",
+                "Name":"Calcium"
+            }
+        ]
+    },
+    {
+        "Pathway":"Urokinase Action Pathway",
+        "Drugs":[
+            {
+                "Drugbank ID":"DB00013",
+                "Name":"Urokinase"
+            },
+            {
+                "Drugbank ID":"DB01022",
+                "Name":"Phylloquinone"
+            },
+            {
+                "Drugbank ID":"DB01373",
+                "Name":"Calcium"
+            }
+        ]
+    },
+    {
+        "Pathway":"Reteplase Action Pathway",
+        "Drugs":[
+            {
+                "Drugbank ID":"DB00015",
+                "Name":"Reteplase"
+            },
+            {
+                "Drugbank ID":"DB01022",
+                "Name":"Phylloquinone"
+            },
+            {
+                "Drugbank ID":"DB01373",
+                "Name":"Calcium"
+            }
+        ]
+    },
+    {
+        "Pathway":"Anistreplase Action Pathway",
+        "Drugs":[
+            {
+                "Drugbank ID":"DB00029",
+                "Name":"Anistreplase"
+            },
+            {
+                "Drugbank ID":"DB01022",
+                "Name":"Phylloquinone"
+            },
+            {
+                "Drugbank ID":"DB01373",
+                "Name":"Calcium"
+            }
+        ]
+    },
+    {
+        "Pathway":"Tenecteplase Action Pathway",
+        "Drugs":[
+            {
+                "Drugbank ID":"DB00031",
+                "Name":"Tenecteplase"
+            },
+            {
+                "Drugbank ID":"DB01022",
+                "Name":"Phylloquinone"
+            },
+            {
+                "Drugbank ID":"DB01373",
+                "Name":"Calcium"
+            }
+        ]
+    },
+    {
+        "Pathway":"Abciximab Action Pathway",
+        "Drugs":[
+            {
+                "Drugbank ID":"DB00054",
+                "Name":"Abciximab"
+            }
+        ]
+    },
+    {
+        "Pathway":"Eptifibatide Action Pathway",
+        "Drugs":[
+            {
+                "Drugbank ID":"DB00063",
+                "Name":"Eptifibatide"
+            }
+        ]
+    },
+    {
+        "Pathway":"Trastuzumab Action Pathway",
+        "Drugs":[
+            {
+                "Drugbank ID":"DB00072",
+                "Name":"Trastuzumab"
+            }
+        ]
+    },
+    {
+        "Pathway":"Streptokinase Action Pathway",
+        "Drugs":[
+            {
+                "Drugbank ID":"DB00086",
+                "Name":"Streptokinase"
+            },
+            {
+                "Drugbank ID":"DB01022",
+                "Name":"Phylloquinone"
+            },
+            {
+                "Drugbank ID":"DB01373",
+                "Name":"Calcium"
+            }
+        ]
+    }
+]
